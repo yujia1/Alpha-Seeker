@@ -1,0 +1,15 @@
+fastapi==0.115.*
+uvicorn[standard]==0.30.*
+pydantic==2.*
+pydantic-settings==2.*
+pandas==2.*
+numpy==2.*
+scipy==1.*
+python-dotenv==1.*
+httpx==0.27.*
+redis==5.*
+pytest-httpx==0.30.*
+ib-insync==0.9.*
+yfinance==0.2.*
+
+

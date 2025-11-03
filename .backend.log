@@ -1,0 +1,13 @@
+INFO:     Started server process [39816]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64604 - "GET /health HTTP/1.1" 200 OK
+/Users/yjia/IdeaProjects/AlphaSeeker/backend/app/services/ib_service.py:26: RuntimeWarning: coroutine 'IB.connectAsync' was never awaited
+  time.sleep(1)
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+INFO:     127.0.0.1:64606 - "GET /health/ib HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [39816]
